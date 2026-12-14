@@ -1,22 +1,37 @@
 
-/* =========================================
+/* =====================================================
    LATEEF AMOO OLAWALE
-   MOTION WEBSITE JAVASCRIPT
-========================================= */
+   PORTFOLIO MOTION ENGINE
+===================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    // 1. PAGE LOADER
+    const body = document.body;
 
-    const loader = document.querySelector(".page-loader");
+    /* ================================================
+       1. PAGE LOADER
+    ================================================ */
 
-    window.addEventListener("load", () => {
-        setTimeout(() => {
-            loader.classList.add("hide");
-        }, 1200);
-    });
+    const pageLoader = document.querySelector(".page-loader");
 
-    // 2. SCROLL REVEAL ANIMATIONS
+    function hideLoader() {
+        if (!pageLoader) return;
+
+        pageLoader.classList.add("hide");
+        body.classList.remove("loading");
+    }
+
+    body.classList.add("loading");
+
+    window.addEventListener("load", hideLoader);
+
+    // Prevent the loader from remaining visible indefinitely.
+    setTimeout(hideLoader, 1800);
+
+
+    /* ================================================
+       2. SCROLL REVEAL ANIMATIONS
+    ================================================ */
 
     const revealElements = document.querySelectorAll(".reveal");
 
@@ -34,7 +49,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         },
         {
-            threshold: 0.12
+            threshold: 0.12,
+            rootMargin: "0px 0px -45px 0px"
         }
     );
 
@@ -42,64 +58,104 @@ document.addEventListener("DOMContentLoaded", () => {
         revealObserver.observe(element);
     });
 
-    // 3. MOBILE NAVIGATION
+
+    /* ================================================
+       3. MOBILE NAVIGATION
+    ================================================ */
 
     const menuToggle = document.getElementById("menuToggle");
     const navLinks = document.getElementById("navLinks");
-
-    menuToggle.addEventListener("click", () => {
-        navLinks.classList.toggle("open");
-    });
-
-    document.querySelectorAll(".nav-link").forEach(link => {
-
-        link.addEventListener("click", () => {
-            navLinks.classList.remove("open");
-        });
-
-    });
-
-    // 4. ACTIVE NAVIGATION ON SCROLL
-
-    const sections = document.querySelectorAll("main section[id]");
     const navigationLinks = document.querySelectorAll(".nav-link");
 
-    window.addEventListener("scroll", () => {
+    function closeMenu() {
+        if (!menuToggle || !navLinks) return;
 
-        let currentSection = "home";
+        navLinks.classList.remove("open");
+        menuToggle.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+    }
 
-        sections.forEach(section => {
+    if (menuToggle && navLinks) {
 
-            const sectionTop = section.offsetTop - 150;
+        menuToggle.setAttribute("aria-expanded", "false");
 
-            if (window.scrollY >= sectionTop) {
-                currentSection = section.getAttribute("id");
-            }
+        menuToggle.addEventListener("click", () => {
+
+            const isOpen = navLinks.classList.toggle("open");
+
+            menuToggle.classList.toggle("active", isOpen);
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
 
         });
 
         navigationLinks.forEach(link => {
 
-            link.classList.remove("active");
+            link.addEventListener("click", closeMenu);
 
-            if (link.getAttribute("href") === "#" + currentSection) {
-                link.classList.add("active");
+        });
+
+        document.addEventListener("click", event => {
+
+            const clickedInsideMenu = navLinks.contains(event.target);
+            const clickedToggle = menuToggle.contains(event.target);
+
+            if (!clickedInsideMenu && !clickedToggle) {
+                closeMenu();
             }
 
         });
 
+    }
+
+
+    /* ================================================
+       4. ACTIVE NAVIGATION ON SCROLL
+    ================================================ */
+
+    const sections = document.querySelectorAll("main section[id]");
+
+    const sectionObserver = new IntersectionObserver(
+        entries => {
+
+            entries.forEach(entry => {
+
+                if (!entry.isIntersecting) return;
+
+                const currentId = entry.target.id;
+
+                navigationLinks.forEach(link => {
+
+                    link.classList.toggle(
+                        "active",
+                        link.getAttribute("href") === `#${currentId}`
+                    );
+
+                });
+
+            });
+
+        },
+        {
+            rootMargin: "-35% 0px -55% 0px",
+            threshold: 0
+        }
+    );
+
+    sections.forEach(section => {
+        sectionObserver.observe(section);
     });
 
-    // 5. CUSTOM CURSOR
+
+    /* ================================================
+       5. CUSTOM CURSOR
+    ================================================ */
 
     const cursorDot = document.querySelector(".cursor-dot");
     const cursorOutline = document.querySelector(".cursor-outline");
 
-    if (
-        window.matchMedia("(pointer: fine)").matches &&
-        cursorDot &&
-        cursorOutline
-    ) {
+    const finePointer = window.matchMedia("(pointer: fine)").matches;
+
+    if (finePointer && cursorDot && cursorOutline) {
 
         let mouseX = 0;
         let mouseY = 0;
@@ -112,18 +168,18 @@ document.addEventListener("DOMContentLoaded", () => {
             mouseX = event.clientX;
             mouseY = event.clientY;
 
-            cursorDot.style.left = mouseX + "px";
-            cursorDot.style.top = mouseY + "px";
+            cursorDot.style.left = `${mouseX}px`;
+            cursorDot.style.top = `${mouseY}px`;
 
         });
 
         function animateCursor() {
 
-            outlineX += (mouseX - outlineX) * 0.15;
-            outlineY += (mouseY - outlineY) * 0.15;
+            outlineX += (mouseX - outlineX) * 0.14;
+            outlineY += (mouseY - outlineY) * 0.14;
 
-            cursorOutline.style.left = outlineX + "px";
-            cursorOutline.style.top = outlineY + "px";
+            cursorOutline.style.left = `${outlineX}px`;
+            cursorOutline.style.top = `${outlineY}px`;
 
             requestAnimationFrame(animateCursor);
 
@@ -131,7 +187,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         animateCursor();
 
-        document.querySelectorAll("a, button").forEach(element => {
+        const interactiveElements = document.querySelectorAll(
+            "a, button, .expertise-card, .project-card"
+        );
+
+        interactiveElements.forEach(element => {
 
             element.addEventListener("mouseenter", () => {
                 cursorOutline.classList.add("hover");
@@ -145,27 +205,131 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    // 6. CLOSE MOBILE MENU WHEN CLICKING OUTSIDE
 
-    document.addEventListener("click", event => {
+    /* ================================================
+       6. CINEMATIC HERO MOUSE MOVEMENT
+    ================================================ */
 
-        if (
-            !navLinks.contains(event.target) &&
-            !menuToggle.contains(event.target)
-        ) {
-            navLinks.classList.remove("open");
+    const hero = document.querySelector(".hero");
+    const heroBackground = document.querySelector(".hero-background");
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (hero && heroBackground && finePointer && !reducedMotion) {
+
+        let targetX = 0;
+        let targetY = 0;
+
+        let currentX = 0;
+        let currentY = 0;
+
+        hero.addEventListener("mousemove", event => {
+
+            const rect = hero.getBoundingClientRect();
+
+            const mousePositionX =
+                (event.clientX - rect.left) / rect.width;
+
+            const mousePositionY =
+                (event.clientY - rect.top) / rect.height;
+
+            targetX = (mousePositionX - 0.5) * -18;
+            targetY = (mousePositionY - 0.5) * -14;
+
+        });
+
+        hero.addEventListener("mouseleave", () => {
+            targetX = 0;
+            targetY = 0;
+        });
+
+        function animateHero() {
+
+            currentX += (targetX - currentX) * 0.035;
+            currentY += (targetY - currentY) * 0.035;
+
+            heroBackground.style.setProperty(
+                "--move-x",
+                `${currentX}px`
+            );
+
+            heroBackground.style.setProperty(
+                "--move-y",
+                `${currentY}px`
+            );
+
+            requestAnimationFrame(animateHero);
+
         }
 
-    });
+        animateHero();
 
-    // 7. FOOTER YEAR
+    }
+
+
+    /* ================================================
+       7. SUBTLE SCROLL DEPTH
+    ================================================ */
+
+    let scrollFrameRequested = false;
+
+    function updateScrollMotion() {
+
+        const scrollPosition = window.scrollY;
+
+        if (heroBackground && !reducedMotion) {
+
+            const heroHeight = hero
+                ? hero.offsetHeight
+                : window.innerHeight;
+
+            if (scrollPosition < heroHeight) {
+
+                heroBackground.style.backgroundPosition =
+                    `center ${scrollPosition * 0.12}px`;
+
+            }
+
+        }
+
+        scrollFrameRequested = false;
+
+    }
+
+    window.addEventListener("scroll", () => {
+
+        if (!scrollFrameRequested) {
+
+            requestAnimationFrame(updateScrollMotion);
+            scrollFrameRequested = true;
+
+        }
+
+    }, { passive: true });
+
+
+    /* ================================================
+       8. FOOTER YEAR
+    ================================================ */
 
     const footerText = document.querySelector(".footer p");
 
     if (footerText) {
+
         footerText.textContent =
-            "© " + new Date().getFullYear() +
-            " LATEEF AMOO OLAWALE. ALL RIGHTS RESERVED.";
+            `© ${new Date().getFullYear()} LATEEF AMOO OLAWALE. ALL RIGHTS RESERVED.`;
+
+    }
+
+
+    /* ================================================
+       9. IMAGE-FREE MOTION INITIALIZATION
+    ================================================ */
+
+    if (reducedMotion) {
+        body.classList.add("reduced-motion");
     }
 
 });
