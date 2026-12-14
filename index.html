@@ -5,25 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Lateef Amoo Olawale | Software Developer & Web Developer</title>
+    <title>Lateef Amoo Olawale | Software Developer</title>
 
-    <meta name="description" content="Lateef Amoo Olawale is a software and web developer creating professional websites, custom business applications, supermarket POS systems and digital solutions.">
-
+    <meta name="description" content="Lateef Amoo Olawale is a software and web developer building professional digital experiences, business applications and websites.">
     <meta name="author" content="Lateef Amoo Olawale">
-
-    <meta name="keywords" content="Lateef Amoo Olawale, Software Developer, Web Developer, Website Development, PHP Developer, JavaScript Developer, MySQL, Business Software, Supermarket POS, Portfolio">
-
-    <meta name="theme-color" content="#080b12">
-
-    <meta property="og:title" content="Lateef Amoo Olawale | Software Developer">
-    <meta property="og:description" content="Explore my portfolio of professional websites, business applications and custom software solutions.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://lateefamoo1614.github.io/LateefDeveloperPortfolio/">
+    <meta name="theme-color" content="#080d16">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -31,26 +22,46 @@
 <body>
 
     <!-- PAGE LOADER -->
-
     <div class="page-loader">
-        <span class="loader-name">LATEEF.</span>
-        <div class="loader-line"></div>
+        <div class="loader-content">
+            <span class="loader-symbol">L.</span>
+            <span class="loader-text">LATEEF AMOO OLAWALE</span>
+            <div class="loader-line"></div>
+        </div>
     </div>
 
-    <!-- CUSTOM CURSOR -->
 
+    <!-- CUSTOM CURSOR -->
     <div class="cursor-dot"></div>
     <div class="cursor-outline"></div>
 
-    <!-- NAVIGATION -->
 
-    <header class="header">
+    <!-- HEADER -->
+    <header class="header" id="header">
 
-        <nav class="navbar" aria-label="Main navigation">
+        <nav class="navbar">
 
-            <a href="#home" class="logo" aria-label="Lateef - Home">
-                L<span>.</span>
+            <a href="#home" class="logo">
+                <span class="logo-symbol">L.</span>
+
+                <span class="logo-text">
+                    LATEEF AMOO OLAWALE
+                    <small>SOFTWARE DEVELOPER</small>
+                </span>
             </a>
+
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation"
+                    aria-controls="navLinks"
+                    aria-expanded="false">
+
+                <span></span>
+                <span></span>
+
+            </button>
+
 
             <div class="nav-links" id="navLinks">
 
@@ -62,261 +73,234 @@
 
                 <a href="#projects" class="nav-link">Projects</a>
 
-                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="nav-link nav-contact">
+                    Let's Talk
+                    <span>↗</span>
+                </a>
 
             </div>
-
-            <a href="#contact" class="nav-button">
-                Let's Talk <span>↗</span>
-            </a>
-
-            <button
-                class="menu-toggle"
-                id="menuToggle"
-                type="button"
-                aria-label="Toggle navigation"
-                aria-controls="navLinks"
-                aria-expanded="false"
-            >
-                <span></span>
-                <span></span>
-            </button>
 
         </nav>
 
     </header>
 
 
+
+    <!-- HERO SECTION -->
     <main>
 
-        <!-- =====================================
-             HERO SECTION
-        ====================================== -->
+    <section class="hero" id="home">
 
-        <section class="hero" id="home">
+        <!-- REAL VIDEO BACKGROUND -->
+        <div class="hero-video-wrapper">
 
-            <div class="hero-background"></div>
+            <video
+                class="hero-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="assets/images/corporate-poster.jpg">
 
-            <div class="hero-content">
+                <source
+                    src="assets/videos/corporate-hero.mp4"
+                    type="video/mp4">
 
-                <div class="availability reveal">
+            </video>
 
-                    <span class="availability-dot"></span>
+        </div>
 
-                    AVAILABLE FOR PROJECTS
 
-                </div>
+        <!-- VIDEO OVERLAY -->
+        <div class="hero-overlay"></div>
 
-                <p class="hero-name reveal">
-                    LATEEF AMOO OLAWALE
+        <div class="hero-grid"></div>
+
+
+        <!-- HERO CONTENT -->
+        <div class="hero-container">
+
+            <div class="hero-topline">
+                <span class="status-indicator"></span>
+
+                AVAILABLE FOR SELECT PROJECTS
+
+                <span class="hero-location">LAGOS, NIGERIA</span>
+            </div>
+
+
+            <div class="hero-main-content">
+
+                <p class="hero-eyebrow">
+                    SOFTWARE DEVELOPMENT / DIGITAL SOLUTIONS
                 </p>
 
-                <p class="hero-intro reveal">
-                    SOFTWARE DEVELOPER / WEB DEVELOPER
-                </p>
 
-                <h1 class="hero-title">
+                <h1 class="hero-heading">
 
-                    <span class="title-line reveal">
-                        I BUILD
+                    Building
+
+                    <span class="heading-outline">
+                        Digital
                     </span>
 
-                    <span class="title-line outline-text reveal">
-                        DIGITAL
-                    </span>
-
-                    <span class="title-line reveal">
-                        EXPERIENCES<span class="period">.</span>
+                    <span class="heading-highlight">
+                        Experiences.
                     </span>
 
                 </h1>
 
-                <div class="hero-bottom">
 
-                    <p>
-                        I build modern websites, intelligent applications
-                        and custom software solutions that help businesses
-                        solve real-world problems and work more efficiently.
-                    </p>
+                <p class="hero-description">
 
-                    <a href="#projects" class="circle-link">
+                    I am Lateef Amoo Olawale, a software and web developer
+                    creating practical digital products, business systems
+                    and professional websites.
 
-                        <span>
-                            EXPLORE<br>
-                            MY WORK
-                        </span>
-
-                        <span class="circle-arrow">
-                            ↓
-                        </span>
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="hero-index">
-                PORTFOLIO — 2026
-            </div>
-
-            <div class="hero-scroll">
-                SCROLL TO EXPLORE <span>↓</span>
-            </div>
-
-        </section>
+                </p>
 
 
-        <!-- =====================================
-             MOVING TEXT
-        ====================================== -->
+                <div class="hero-actions">
 
-        <section class="marquee-section" aria-label="Areas of expertise">
+                    <a href="#projects" class="primary-button">
 
-            <div class="marquee-track">
-
-                <div class="marquee-content">
-
-                    <span>CREATIVE DEVELOPMENT</span>
-
-                    <span class="marquee-star">✳</span>
-
-                    <span>SOFTWARE ENGINEERING</span>
-
-                    <span class="marquee-star">✳</span>
-
-                    <span>WEB DEVELOPMENT</span>
-
-                    <span class="marquee-star">✳</span>
-
-                    <span>BUSINESS SOLUTIONS</span>
-
-                    <span class="marquee-star">✳</span>
-
-                    <span>CREATIVE DEVELOPMENT</span>
-
-                    <span class="marquee-star">✳</span>
-
-                    <span>SOFTWARE ENGINEERING</span>
-
-                    <span class="marquee-star">✳</span>
-
-                    <span>WEB DEVELOPMENT</span>
-
-                    <span class="marquee-star">✳</span>
-
-                    <span>BUSINESS SOLUTIONS</span>
-
-                    <span class="marquee-star">✳</span>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =====================================
-             ABOUT SECTION
-        ====================================== -->
-
-        <section class="section about-section" id="about">
-
-            <div class="section-label reveal">
-
-                <span>01 / ABOUT ME</span>
-
-                <span>GET TO KNOW ME</span>
-
-            </div>
-
-            <div class="about-grid">
-
-                <div class="about-heading reveal">
-
-                    <p class="small-heading">
-                        A LITTLE INTRODUCTION
-                    </p>
-
-                    <h2>
-                        Turning ideas into
-                        <span class="muted-text">
-                            digital reality.
-                        </span>
-                    </h2>
-
-                </div>
-
-                <div class="about-description reveal">
-
-                    <p class="about-main">
-                        I'm Lateef Amoo Olawale, a software and web
-                        developer passionate about building meaningful
-                        digital products.
-                    </p>
-
-                    <p>
-                        I develop responsive websites, business management
-                        systems and custom software applications designed
-                        to make everyday operations easier and more efficient.
-                    </p>
-
-                    <p>
-                        My approach combines practical problem-solving,
-                        clean development and modern user experiences.
-                        I enjoy transforming challenging ideas into
-                        functional digital products.
-                    </p>
-
-                    <p>
-                        My goal is to create digital solutions that are
-                        useful, reliable, accessible and designed around
-                        the people who use them.
-                    </p>
-
-                    <a href="#contact" class="text-link">
-
-                        LET'S WORK TOGETHER
+                        Explore My Work
 
                         <span>↗</span>
 
                     </a>
 
+
+                    <a href="#contact" class="secondary-button">
+
+                        Start a Conversation
+
+                        <span>→</span>
+
+                    </a>
+
                 </div>
 
             </div>
 
-        </section>
+
+            <!-- HERO FOOTER -->
+            <div class="hero-bottom">
+
+                <div class="hero-bottom-left">
+
+                    <span class="hero-index">01 / 05</span>
+
+                    <span class="hero-bottom-line"></span>
+
+                    <span>INNOVATION THROUGH TECHNOLOGY</span>
+
+                </div>
 
 
-        <!-- =====================================
-             EXPERTISE SECTION
-        ====================================== -->
+                <a href="#about" class="scroll-indicator">
 
-        <section class="section expertise-section" id="expertise">
+                    <span>SCROLL TO DISCOVER</span>
 
-            <div class="section-label reveal">
+                    <span class="scroll-arrow">↓</span>
 
-                <span>02 / EXPERTISE</span>
+                </a>
 
-                <span>WHAT I DO</span>
+
+                <div class="hero-bottom-right">
+
+                    INDEPENDENT SOFTWARE DEVELOPER
+
+                </div>
 
             </div>
 
-            <h2 class="section-title reveal">
+        </div>
 
-                My technical
-                <span class="muted-text">
-                    expertise.
-                </span>
+    </section>
 
-            </h2>
+
+
+    <!-- INTRODUCTION -->
+    <section class="intro-section" id="about">
+
+        <div class="section-container">
+
+            <div class="section-label">
+                <span>01</span>
+                ABOUT ME
+            </div>
+
+
+            <div class="intro-content">
+
+                <p class="intro-heading">
+
+                    Technology should do more than look good.
+                    It should <span>solve problems</span>,
+                    improve businesses and create better experiences.
+
+                </p>
+
+
+                <div class="intro-bottom">
+
+                    <p>
+                        I develop websites and software applications
+                        designed around real business needs. My focus
+                        is on functionality, usability, performance
+                        and professional presentation.
+                    </p>
+
+
+                    <a href="#expertise" class="text-link">
+                        DISCOVER MY EXPERTISE
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- EXPERTISE -->
+    <section class="expertise-section" id="expertise">
+
+        <div class="section-container">
+
+            <div class="section-heading-row">
+
+                <div>
+                    <div class="section-label">
+                        <span>02</span>
+                        WHAT I DO
+                    </div>
+
+                    <h2>
+                        Turning ideas into
+                        <span>working solutions.</span>
+                    </h2>
+                </div>
+
+
+                <p class="section-heading-description">
+                    Practical development skills for businesses,
+                    organisations and ambitious ideas.
+                </p>
+
+            </div>
+
+
 
             <div class="expertise-grid">
 
-                <!-- SERVICE 1 -->
-
-                <article class="expertise-card reveal">
+                <article class="expertise-card">
 
                     <span class="service-number">01</span>
 
@@ -325,206 +309,129 @@
                     <h3>Web Development</h3>
 
                     <p>
-                        Modern, responsive and professional websites
-                        built to deliver excellent experiences across
-                        desktop, tablet and mobile devices.
+                        Professional, responsive websites designed
+                        to communicate your brand and connect with
+                        your customers.
                     </p>
 
-                    <span class="service-tags">
-                        HTML / CSS / JAVASCRIPT
-                    </span>
+                    <span class="service-arrow">↗</span>
 
                 </article>
 
 
-                <!-- SERVICE 2 -->
 
-                <article class="expertise-card reveal">
+                <article class="expertise-card">
 
                     <span class="service-number">02</span>
 
                     <div class="service-icon">▣</div>
 
-                    <h3>Software Development</h3>
+                    <h3>Business Software</h3>
 
                     <p>
-                        Custom business applications and management
-                        systems designed around real operational needs
-                        and business processes.
+                        Custom business applications that help
+                        organisations manage operations and
+                        improve everyday processes.
                     </p>
 
-                    <span class="service-tags">
-                        PHP / MYSQL / DATABASES
-                    </span>
+                    <span class="service-arrow">↗</span>
 
                 </article>
 
 
-                <!-- SERVICE 3 -->
 
-                <article class="expertise-card reveal">
+                <article class="expertise-card">
 
                     <span class="service-number">03</span>
 
                     <div class="service-icon">◈</div>
 
-                    <h3>Business Solutions</h3>
+                    <h3>POS & Inventory Systems</h3>
 
                     <p>
-                        Digital systems that improve business workflows,
-                        inventory management, sales operations and
-                        operational efficiency.
+                        Sales management, inventory control,
+                        product management and reporting systems
+                        for retail businesses.
                     </p>
 
-                    <span class="service-tags">
-                        POS / INVENTORY / AUTOMATION
-                    </span>
+                    <span class="service-arrow">↗</span>
 
                 </article>
 
 
-                <!-- SERVICE 4 -->
 
-                <article class="expertise-card reveal">
+                <article class="expertise-card">
 
                     <span class="service-number">04</span>
 
-                    <div class="service-icon">✳</div>
+                    <div class="service-icon">◎</div>
 
-                    <h3>UI & UX Design</h3>
+                    <h3>UI & Digital Experiences</h3>
 
                     <p>
-                        Thoughtful interfaces, intuitive navigation
-                        and user-focused digital experiences designed
-                        for usability and clarity.
+                        Clean interfaces, intuitive interactions
+                        and thoughtful digital experiences
+                        across different devices.
                     </p>
 
-                    <span class="service-tags">
-                        UI DESIGN / RESPONSIVE DESIGN
-                    </span>
+                    <span class="service-arrow">↗</span>
 
                 </article>
 
             </div>
 
+        </div>
 
-            <!-- TECHNOLOGIES -->
+    </section>
 
-            <div class="skills-area reveal">
 
-                <p class="small-heading">
-                    TECHNOLOGIES I WORK WITH
-                </p>
 
-                <div class="skills-list">
+    <!-- SELECTED PROJECTS -->
+    <section class="projects-section" id="projects">
 
-                    <span>HTML5</span>
+        <div class="section-container">
 
-                    <span>CSS3</span>
-
-                    <span>JavaScript</span>
-
-                    <span>PHP</span>
-
-                    <span>MySQL</span>
-
-                    <span>Git</span>
-
-                    <span>GitHub</span>
-
-                    <span>Responsive Design</span>
-
-                </div>
-
+            <div class="section-label">
+                <span>03</span>
+                SELECTED WORK
             </div>
 
-        </section>
 
+            <div class="projects-heading">
 
-        <!-- =====================================
-             PROJECTS SECTION
-        ====================================== -->
-
-        <section class="section projects-section" id="projects">
-
-            <div class="section-label reveal">
-
-                <span>03 / SELECTED WORK</span>
-
-                <span>MY PROJECTS</span>
-
-            </div>
-
-            <div class="projects-heading reveal">
-
-                <h2 class="section-title">
-
-                    Selected
-                    <span class="muted-text">
-                        projects.
-                    </span>
-
+                <h2>
+                    Projects that bring
+                    <span>ideas to life.</span>
                 </h2>
 
                 <p>
-                    A collection of websites, digital experiences
-                    and software solutions I've developed.
+                    A selection of websites and digital products
+                    I have developed.
                 </p>
 
             </div>
+
 
 
             <div class="projects-grid">
 
 
-                <!-- =================================
-                     PROJECT 1: TASTE HAVEN
-                ================================== -->
-
-                <article class="project-card reveal">
+                <!-- TASTE HAVEN -->
+                <article class="project-card">
 
                     <a
                         href="https://sandra1614.github.io/TASTE-HAVEN-RSETAURANT/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="project-visual taste-haven"
-                        aria-label="Visit Taste Haven restaurant website"
-                    >
+                        class="project-preview taste-preview">
 
-                        <div class="project-window">
-
-                            <div class="window-top">
-
-                                <span></span>
-                                <span></span>
-                                <span></span>
-
-                                <small>TASTE HAVEN</small>
-
-                            </div>
-
-                            <div class="taste-preview">
-
-                                <span>
-                                    AUTHENTIC NIGERIAN FLAVOURS
-                                </span>
-
-                                <strong>
-                                    A TASTE<br>
-                                    TO REMEMBER.
-                                </strong>
-
-                                <small>
-                                    EXPLORE OUR MENU ↗
-                                </small>
-
-                            </div>
-
+                        <div class="preview-content">
+                            <span>TASTE HAVEN</span>
+                            <strong>Authentic Nigerian Flavours</strong>
+                            <small>EXPLORE WEBSITE ↗</small>
                         </div>
 
-                        <span class="project-view">
-                            VIEW LIVE WEBSITE ↗
-                        </span>
+                        <span class="preview-number">01</span>
 
                     </a>
 
@@ -532,80 +439,41 @@
                     <div class="project-info">
 
                         <div>
-
                             <h3>Taste Haven</h3>
 
-                            <p>
-                                Restaurant Website / Food Ordering Experience
-                            </p>
-
+                            <p>Restaurant Website · Food & Hospitality</p>
                         </div>
 
-                        <span class="project-year">
-                            2026
-                        </span>
-
-                    </div>
-
-                    <div class="project-tech">
-
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+                        <a
+                            href="https://sandra1614.github.io/TASTE-HAVEN-RSETAURANT/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Visit Taste Haven website">
+                            ↗
+                        </a>
 
                     </div>
 
                 </article>
 
 
-                <!-- =================================
-                     PROJECT 2: MONEYWISE
-                ================================== -->
 
-                <article class="project-card reveal">
+                <!-- MONEYWISE -->
+                <article class="project-card">
 
                     <a
                         href="https://sandra1614.github.io/MoneyWise/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="project-visual moneywise"
-                        aria-label="Visit MoneyWise application"
-                    >
+                        class="project-preview money-preview">
 
-                        <div class="project-window">
-
-                            <div class="window-top">
-
-                                <span></span>
-                                <span></span>
-                                <span></span>
-
-                                <small>MONEYWISE</small>
-
-                            </div>
-
-                            <div class="money-preview">
-
-                                <small>
-                                    SMARTER FINANCIAL MANAGEMENT
-                                </small>
-
-                                <strong>
-                                    MAKE YOUR<br>
-                                    MONEY COUNT.
-                                </strong>
-
-                                <span>
-                                    TRACK. PLAN. GROW.
-                                </span>
-
-                            </div>
-
+                        <div class="preview-content">
+                            <span>MONEYWISE</span>
+                            <strong>Take Control of Your Money</strong>
+                            <small>EXPLORE WEBSITE ↗</small>
                         </div>
 
-                        <span class="project-view">
-                            VIEW LIVE WEBSITE ↗
-                        </span>
+                        <span class="preview-number">02</span>
 
                     </a>
 
@@ -613,80 +481,41 @@
                     <div class="project-info">
 
                         <div>
-
                             <h3>MoneyWise</h3>
 
-                            <p>
-                                Financial Management Application
-                            </p>
-
+                            <p>Financial Platform · Web Application</p>
                         </div>
 
-                        <span class="project-year">
-                            2026
-                        </span>
-
-                    </div>
-
-                    <div class="project-tech">
-
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+                        <a
+                            href="https://sandra1614.github.io/MoneyWise/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Visit MoneyWise website">
+                            ↗
+                        </a>
 
                     </div>
 
                 </article>
 
 
-                <!-- =================================
-                     PROJECT 3: MEDICONNECT AI
-                ================================== -->
 
-                <article class="project-card reveal">
+                <!-- MEDICONNECT -->
+                <article class="project-card">
 
                     <a
                         href="https://sandra1614.github.io/MediConnect-AI/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="project-visual mediconnect"
-                        aria-label="Visit MediConnect AI platform"
-                    >
+                        class="project-preview medical-preview">
 
-                        <div class="project-window">
-
-                            <div class="window-top">
-
-                                <span></span>
-                                <span></span>
-                                <span></span>
-
-                                <small>MEDICONNECT AI</small>
-
-                            </div>
-
-                            <div class="medical-preview">
-
-                                <small>
-                                    CONNECTED HEALTHCARE
-                                </small>
-
-                                <strong>
-                                    HEALTHCARE,<br>
-                                    REIMAGINED.
-                                </strong>
-
-                                <span>
-                                    SMARTER DIGITAL CONNECTIONS
-                                </span>
-
-                            </div>
-
+                        <div class="preview-content">
+                            <span>MEDICONNECT AI</span>
+                            <strong>Technology Meets Healthcare</strong>
+                            <small>EXPLORE WEBSITE ↗</small>
                         </div>
 
-                        <span class="project-view">
-                            VIEW LIVE WEBSITE ↗
-                        </span>
+                        <span class="preview-number">03</span>
 
                     </a>
 
@@ -694,80 +523,41 @@
                     <div class="project-info">
 
                         <div>
-
                             <h3>MediConnect AI</h3>
 
-                            <p>
-                                Healthcare Digital Platform
-                            </p>
-
+                            <p>Healthcare Technology · Web Application</p>
                         </div>
 
-                        <span class="project-year">
-                            2026
-                        </span>
-
-                    </div>
-
-                    <div class="project-tech">
-
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+                        <a
+                            href="https://sandra1614.github.io/MediConnect-AI/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Visit MediConnect AI website">
+                            ↗
+                        </a>
 
                     </div>
 
                 </article>
 
 
-                <!-- =================================
-                     PROJECT 4: SUPERMARKET POS
-                ================================== -->
 
-                <article class="project-card reveal">
+                <!-- SUPERMARKET -->
+                <article class="project-card">
 
                     <a
                         href="https://lateefamoo1614.github.io/Supermarketfront/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="project-visual supermarket"
-                        aria-label="Visit supermarket storefront demo"
-                    >
+                        class="project-preview supermarket-preview">
 
-                        <div class="project-window">
-
-                            <div class="window-top">
-
-                                <span></span>
-                                <span></span>
-                                <span></span>
-
-                                <small>SUPERMARKET POS</small>
-
-                            </div>
-
-                            <div class="pos-preview">
-
-                                <small>
-                                    BUSINESS MANAGEMENT SYSTEM
-                                </small>
-
-                                <strong>
-                                    SMARTER<br>
-                                    RETAIL OPERATIONS.
-                                </strong>
-
-                                <span>
-                                    POINT OF SALE / INVENTORY
-                                </span>
-
-                            </div>
-
+                        <div class="preview-content">
+                            <span>SUPERMARKET</span>
+                            <strong>Modern Retail Experience</strong>
+                            <small>EXPLORE WEBSITE ↗</small>
                         </div>
 
-                        <span class="project-view">
-                            VIEW STOREFRONT ↗
-                        </span>
+                        <span class="preview-number">04</span>
 
                     </a>
 
@@ -775,26 +565,18 @@
                     <div class="project-info">
 
                         <div>
+                            <h3>Supermarket Website</h3>
 
-                            <h3>Supermarket POS</h3>
-
-                            <p>
-                                Retail Management / Point of Sale System
-                            </p>
-
+                            <p>Retail · E-commerce Frontend</p>
                         </div>
 
-                        <span class="project-year">
-                            2026
-                        </span>
-
-                    </div>
-
-                    <div class="project-tech">
-
-                        <span>PHP</span>
-                        <span>MySQL</span>
-                        <span>JavaScript</span>
+                        <a
+                            href="https://lateefamoo1614.github.io/Supermarketfront/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Visit supermarket website">
+                            ↗
+                        </a>
 
                     </div>
 
@@ -803,112 +585,138 @@
 
             </div>
 
+        </div>
 
-            <p class="projects-note reveal">
-                MORE PROJECTS AND NEW IDEAS ARE ALWAYS IN DEVELOPMENT.
-            </p>
-
-        </section>
+    </section>
 
 
-        <!-- =====================================
-             CONTACT SECTION
-        ====================================== -->
 
-        <section class="contact-section" id="contact">
+    <!-- CALL TO ACTION -->
+    <section class="cta-section">
 
-            <div class="contact-inner">
+        <div class="section-container">
 
-                <div class="section-label reveal">
+            <div class="section-label">
+                <span>04</span>
+                LET'S CREATE SOMETHING
+            </div>
 
-                    <span>04 / GET IN TOUCH</span>
 
-                    <span>LET'S CONNECT</span>
+            <h2>
+                Have an idea?
+                <span>Let's make it happen.</span>
+            </h2>
+
+
+            <a href="#contact" class="primary-button">
+                Discuss Your Project
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+
+        <div class="section-container">
+
+            <div class="section-label">
+                <span>05</span>
+                GET IN TOUCH
+            </div>
+
+
+            <div class="contact-content">
+
+                <div class="contact-left">
+
+                    <h2>
+                        Let's start a
+                        <span>conversation.</span>
+                    </h2>
+
+                    <p>
+                        For software development, website projects,
+                        remote opportunities and professional
+                        collaborations, feel free to contact me.
+                    </p>
 
                 </div>
 
-                <p class="contact-intro reveal">
-                    HAVE A PROJECT IN MIND?
-                </p>
 
-                <h2 class="contact-heading reveal">
+                <div class="contact-details">
 
-                    LET'S MAKE<br>
+                    <div class="contact-item">
+                        <span>EMAIL</span>
 
-                    IT <span>HAPPEN.</span>
-
-                </h2>
-
-
-                <a
-                    href="mailto:lateefamoo57@gmail.com"
-                    class="contact-email reveal"
-                >
-
-                    lateefamoo57@gmail.com
-
-                    <span>↗</span>
-
-                </a>
+                        <a href="mailto:lateefamoo57@gmail.com">
+                            lateefamoo57@gmail.com ↗
+                        </a>
+                    </div>
 
 
-                <div class="contact-links reveal">
+                    <div class="contact-item">
+                        <span>PHONE / WHATSAPP</span>
 
-                    <a
-                        href="https://wa.me/2347054161155"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        WHATSAPP ↗
-                    </a>
+                        <a href="https://wa.me/2347054161155"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            +234 705 416 1155 ↗
+                        </a>
+                    </div>
 
-                    <a href="tel:+2347054161155">
-                        CALL ME ↗
-                    </a>
 
-                    <a href="mailto:lateefamoo57@gmail.com">
-                        EMAIL ME ↗
-                    </a>
+                    <div class="contact-item">
+                        <span>GITHUB</span>
 
-                    <a
-                        href="https://github.com/lateefamoo1614"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        GITHUB ↗
-                    </a>
+                        <a href="https://github.com/lateefamoo1614"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            github.com/lateefamoo1614 ↗
+                        </a>
+                    </div>
 
                 </div>
 
             </div>
 
-        </section>
+        </div>
+
+    </section>
 
     </main>
 
 
-    <!-- =====================================
-         FOOTER
-    ====================================== -->
 
+    <!-- FOOTER -->
     <footer class="footer">
 
-        <a href="#home" class="footer-logo" aria-label="Back to home">
-            L<span>.</span>
-        </a>
+        <div class="footer-container">
 
-        <p>
-            © 2026 LATEEF AMOO OLAWALE. ALL RIGHTS RESERVED.
-        </p>
+            <a href="#home" class="footer-logo">
+                L.
+            </a>
 
-        <a href="#home" class="back-top">
-            BACK TO TOP ↑
-        </a>
+
+            <p>
+                © <span id="currentYear"></span>
+                LATEEF AMOO OLAWALE.
+                ALL RIGHTS RESERVED.
+            </p>
+
+
+            <a href="#home" class="back-to-top">
+                BACK TO TOP ↑
+            </a>
+
+        </div>
 
     </footer>
 
-
-    <!-- JAVASCRIPT -->
 
     <script src="script.js"></script>
 
